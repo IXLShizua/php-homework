@@ -4,3 +4,6 @@
 /report.typ
 /report.pdf
 /screenshots/
+
+# Служебные файлы macOS
+.DS_Store
